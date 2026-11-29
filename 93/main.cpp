@@ -4,7 +4,7 @@ import std;
 
 int main() {
 	DataModel::Person person("Kole", "Webb");
-	DataModel::Address address; // Печатает Address::Address().
+	DataModel::Address address; // Выводит Address::Address().
 	DataModel::Persons persons;
 	persons.push_back(person);
 
