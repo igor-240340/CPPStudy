@@ -3,3 +3,5 @@ x64/
 *.bat
 *.md
 !README.md
+!AGENTS.md
+!.opencode/commands/*.md
